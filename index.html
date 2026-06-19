@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GarmentKu — Sablon, Bordir & Clothing Apparel Profesional</title>
+    <meta name="description" content="GarmentKu - Solusi sablon, bordir & clothing apparel berkualitas. Melayani kebutuhan seragam, merchandise, clothing brand, komunitas, perusahaan, dan instansi dengan hasil terbaik.">
+    <meta name="keywords" content="sablon, bordir, clothing, apparel, konveksi, kaos custom, polo shirt, jaket, seragam">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwindcss.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        'navy-light': '#1E293B',
+                        blue: '#2563EB',
+                        'blue-dark': '#1D4ED8',
+                        'blue-light': '#3B82F6',
+                        light: '#F8FAFC',
+                        'gray-custom': '#94A3B8',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-inter text-navy bg-white antialiased">
+
+    <!-- ==================== SCROLL PROGRESS BAR ==================== -->
+    <div class="scroll-progress"></div>
+
+    <!-- ==================== PRELOADER ==================== -->
+    <div class="preloader">
+        <div class="text-center">
+            <div class="preloader-spinner mb-4"></div>
+            <p class="text-white font-poppins font-semibold text-lg tracking-wider">GARMENTKU</p>
+        </div>
+    </div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar fixed top-0 left-0 w-full z-50" data-transparent="true">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-blue rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <i class="ri-shirt-line text-white text-xl"></i>
+                    </div>
+                    <span class="font-poppins font-bold text-xl text-white navbar-logo-text transition-colors duration-300">
+                        Garment<span class="text-blue">Ku</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-1">
+                    <a href="#home" class="nav-link active px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Home</a>
+                    <a href="#about" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">About Us</a>
+                    <a href="#services" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Services</a>
+                    <a href="#portfolio" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Portfolio</a>
+                    <a href="#process" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Process</a>
+                    <a href="#testimonials" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Testimonials</a>
+                    <a href="#contact" class="nav-link px-4 py-2 text-sm font-medium text-white/80 hover:text-white transition-colors duration-300 relative">Contact</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#contact" class="bg-blue hover:bg-blue-dark text-white px-6 py-2.5 rounded-lg text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-blue/25 hover:-translate-y-0.5">
+                        <i class="ri-whatsapp-line mr-1"></i> Hubungi Kami
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button class="hamburger lg:hidden p-2 z-[60]" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Mobile Menu Panel -->
+    <div class="mobile-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://wa.me/6281234567890" target="_blank" class="inline-flex items-center justify-center gap-2 bg-blue hover:bg-blue-dark text-white px-6 py-3 rounded-lg font-semibold text-sm mt-6 transition-all duration-300">
+            <i class="ri-whatsapp-line"></i> Hubungi Kami
+        </a>
+    </div>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-bg relative min-h-screen flex items-center overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 bg-blue/10 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-blue/5 rounded-full blur-3xl animate-float-delayed"></div>
+
+        <!-- Grid Pattern Overlay -->
+        <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle, #fff 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+            <div class="max-w-4xl">
+                <!-- Badge -->
+                <div data-aos="fade-down" data-aos-delay="100" class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 rounded-full px-5 py-2 mb-8">
+                    <span class="w-2 h-2 bg-blue rounded-full animate-pulse"></span>
+                    <span class="text-white/80 text-sm font-medium">Sablon • Bordir • Clothing Apparel</span>
+                </div>
+
+                <!-- Heading -->
+                <h1 data-aos="fade-up" data-aos-delay="200" class="font-poppins font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white leading-tight mb-6">
+                    SOLUSI SABLON, BORDIR &
+                    <span class="text-gradient"> APPAREL</span>
+                    BERKUALITAS
+                </h1>
+
+                <!-- Subheading -->
+                <p data-aos="fade-up" data-aos-delay="300" class="text-lg sm:text-xl text-white/70 max-w-2xl mb-10 leading-relaxed">
+                    Melayani kebutuhan seragam, merchandise, clothing brand, komunitas, perusahaan, dan instansi dengan hasil terbaik.
+                </p>
+
+                <!-- Buttons -->
+                <div data-aos="fade-up" data-aos-delay="400" class="flex flex-col sm:flex-row gap-4 mb-16">
+                    <a href="https://wa.me/6281234567890" target="_blank" class="inline-flex items-center justify-center gap-2 bg-blue hover:bg-blue-dark text-white px-8 py-4 rounded-xl font-semibold text-base transition-all duration-300 hover:shadow-xl hover:shadow-blue/30 hover:-translate-y-1">
+                        <i class="ri-whatsapp-line text-lg"></i> Konsultasi Sekarang
+                    </a>
+                    <a href="#portfolio" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-xl font-semibold text-base transition-all duration-300 hover:-translate-y-1">
+                        <i class="ri-gallery-line text-lg"></i> Lihat Portfolio
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div data-aos="fade-up" data-aos-delay="500" class="grid grid-cols-3 gap-6 sm:gap-10 max-w-lg">
+                    <div class="text-center sm:text-left">
+                        <div class="font-poppins font-bold text-3xl sm:text-4xl text-white counter-value" data-counter="500">0</div>
+                        <div class="text-blue text-lg font-bold">+</div>
+                        <div class="text-white/60 text-sm mt-1">Project Selesai</div>
+                    </div>
+                    <div class="text-center sm:text-left border-l border-white/10 pl-6 sm:pl-10">
+                        <div class="font-poppins font-bold text-3xl sm:text-4xl text-white counter-value" data-counter="300">0</div>
+                        <div class="text-blue text-lg font-bold">+</div>
+                        <div class="text-white/60 text-sm mt-1">Client</div>
+                    </div>
+                    <div class="text-center sm:text-left border-l border-white/10 pl-6 sm:pl-10">
+                        <div class="font-poppins font-bold text-3xl sm:text-4xl text-white counter-value" data-counter="5">0</div>
+                        <div class="text-blue text-lg font-bold">+</div>
+                        <div class="text-white/60 text-sm mt-1">Tahun Pengalaman</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-indicator-mouse">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT US ==================== -->
+    <section id="about" class="py-20 lg:py-28 bg-white bg-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <!-- Left - Image -->
+                <div data-aos="fade-right" class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <div class="img-placeholder img-placeholder-lg">
+                            <i class="ri-store-2-line text-5xl text-blue/40 mb-3"></i>
+                            <span class="text-navy/40 font-medium">Foto Workshop</span>
+                            <span class="text-navy/30 text-sm">img/workshop.jpg</span>
+                        </div>
+                    </div>
+                    <!-- Experience Badge -->
+                    <div class="absolute -bottom-6 -right-6 bg-blue text-white rounded-2xl p-6 shadow-xl shadow-blue/20 hidden sm:block">
+                        <div class="font-poppins font-bold text-3xl">5+</div>
+                        <div class="text-white/80 text-sm">Tahun<br>Pengalaman</div>
+                    </div>
+                    <!-- Decorative -->
+                    <div class="absolute -top-4 -left-4 w-24 h-24 border-2 border-blue/20 rounded-2xl -z-10"></div>
+                </div>
+
+                <!-- Right - Content -->
+                <div data-aos="fade-left">
+                    <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                        <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                        <span class="text-blue text-sm font-semibold uppercase tracking-wider">About Us</span>
+                    </div>
+                    <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-6 leading-tight">
+                        Tentang <span class="text-blue">GarmentKu</span>
+                    </h2>
+                    <p class="text-gray-custom leading-relaxed mb-6">
+                        GarmentKu adalah UMKM yang bergerak di bidang sablon, bordir, dan produksi clothing apparel sejak tahun 2019. Kami berkomitmen memberikan layanan produksi garmen berkualitas tinggi dengan harga yang kompetitif untuk berbagai kebutuhan — mulai dari seragam perusahaan, merchandise event, clothing brand, hingga kebutuhan komunitas dan instansi.
+                    </p>
+                    <p class="text-gray-custom leading-relaxed mb-8">
+                        Didukung oleh tim profesional dan peralatan modern, kami telah dipercaya oleh ratusan client dari berbagai daerah untuk menghasilkan produk yang memenuhi standar kualitas tertinggi.
+                    </p>
+
+                    <!-- Visi Misi -->
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="bg-light rounded-xl p-6 border border-gray-100">
+                            <div class="w-10 h-10 bg-blue/10 rounded-lg flex items-center justify-center mb-4">
+                                <i class="ri-eye-line text-blue text-xl"></i>
+                            </div>
+                            <h3 class="font-poppins font-semibold text-navy mb-2">Visi</h3>
+                            <p class="text-gray-custom text-sm leading-relaxed">
+                                Menjadi penyedia solusi garmen terdepan yang mengutamakan kualitas, inovasi, dan kepuasan pelanggan di Indonesia.
+                            </p>
+                        </div>
+                        <div class="bg-light rounded-xl p-6 border border-gray-100">
+                            <div class="w-10 h-10 bg-blue/10 rounded-lg flex items-center justify-center mb-4">
+                                <i class="ri-flag-line text-blue text-xl"></i>
+                            </div>
+                            <h3 class="font-poppins font-semibold text-navy mb-2">Misi</h3>
+                            <p class="text-gray-custom text-sm leading-relaxed">
+                                Memberikan produk berkualitas premium, layanan responsif, dan harga kompetitif bagi setiap pelanggan kami.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== OUR SERVICES ==================== -->
+    <section id="services" class="py-20 lg:py-28 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Our Services</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Layanan <span class="text-blue">Kami</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Kami menyediakan berbagai layanan produksi garmen berkualitas tinggi untuk memenuhi kebutuhan bisnis Anda.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-icon">
+                        <i class="ri-hand-heart-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Sablon Manual</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Teknik sablon tradisional dengan hasil tajam dan tahan lama, cocok untuk produksi dalam jumlah besar.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-card-icon">
+                        <i class="ri-printer-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Sablon DTF</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Teknologi Direct to Film untuk detail warna yang lebih tajam, cocok untuk desain full color dan foto.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-icon">
+                        <i class="ri-paint-brush-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Sablon Plastisol</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Hasil sablon timbul dan mengkilap dengan daya tahan tinggi, ideal untuk kaos premium dan merchandise.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-card-icon">
+                        <i class="ri-scissors-cut-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Bordir Komputer</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Bordir presisi tinggi dengan mesin komputer modern, menghasilkan detail logo dan desain yang rapi.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-icon">
+                        <i class="ri-t-shirt-2-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Kaos Custom</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Produksi kaos custom dengan berbagai jenis bahan dan teknik cetak sesuai kebutuhan brand Anda.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-card-icon">
+                        <i class="ri-polo-shirt-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Polo Shirt</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Polo shirt berkualitas untuk kebutuhan seragam kantor, event, dan corporate branding perusahaan.</p>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-icon">
+                        <i class="ri-shirt-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Jaket</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Produksi jaket custom termasuk bomber, varsity, hoodie, dan windbreaker dengan kualitas premium.</p>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="service-card group" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-card-icon">
+                        <i class="ri-team-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Seragam Perusahaan</h3>
+                    <p class="text-gray-custom text-sm leading-relaxed">Pembuatan seragam perusahaan lengkap mulai dari desain, produksi, hingga bordir logo profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO ==================== -->
+    <section id="portfolio" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Portfolio</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Hasil Karya <span class="text-blue">Kami</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Berikut adalah beberapa hasil produksi kami yang telah dipercaya oleh ratusan client.
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="kaos">Kaos</button>
+                <button class="filter-btn" data-filter="polo">Polo</button>
+                <button class="filter-btn" data-filter="jaket">Jaket</button>
+                <button class="filter-btn" data-filter="bordir">Bordir</button>
+                <button class="filter-btn" data-filter="seragam">Seragam</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="portfolio-item" data-category="kaos" data-title="Kaos Custom" data-description="Sablon DTF Full Color" data-aos="fade-up" data-aos-delay="100">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-t-shirt-2-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Kaos Custom #1</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Kaos Custom</h4>
+                        <span>Sablon DTF Full Color</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="portfolio-item" data-category="polo" data-title="Polo Shirt Corporate" data-description="Bordir Logo Perusahaan" data-aos="fade-up" data-aos-delay="150">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-polo-shirt-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Polo Shirt #1</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Polo Shirt Corporate</h4>
+                        <span>Bordir Logo Perusahaan</span>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="portfolio-item" data-category="jaket" data-title="Jaket Bomber" data-description="Custom Bordir & Sablon" data-aos="fade-up" data-aos-delay="200">
+                    <div class="img-placeholder aspect-[4/3]">
+                        <i class="ri-shirt-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Jaket Bomber #1</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Jaket Bomber</h4>
+                        <span>Custom Bordir & Sablon</span>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="portfolio-item" data-category="bordir" data-title="Bordir Logo" data-description="Bordir Komputer Presisi" data-aos="fade-up" data-aos-delay="100">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-scissors-cut-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Bordir Komputer #1</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Bordir Logo</h4>
+                        <span>Bordir Komputer Presisi</span>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="portfolio-item" data-category="seragam" data-title="Seragam Kantor" data-description="Set Lengkap Perusahaan" data-aos="fade-up" data-aos-delay="150">
+                    <div class="img-placeholder aspect-[4/3]">
+                        <i class="ri-team-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Seragam Kantor #1</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Seragam Kantor</h4>
+                        <span>Set Lengkap Perusahaan</span>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="portfolio-item" data-category="kaos" data-title="Kaos Event" data-description="Sablon Manual Premium" data-aos="fade-up" data-aos-delay="200">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-t-shirt-2-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Kaos Event #2</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Kaos Event</h4>
+                        <span>Sablon Manual Premium</span>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="portfolio-item" data-category="polo" data-title="Polo Shirt Komunitas" data-description="Bordir & Sablon DTF" data-aos="fade-up" data-aos-delay="100">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-polo-shirt-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Polo Shirt #2</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Polo Shirt Komunitas</h4>
+                        <span>Bordir & Sablon DTF</span>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="portfolio-item" data-category="jaket" data-title="Jaket Varsity" data-description="Bordir Punggung & Dada" data-aos="fade-up" data-aos-delay="150">
+                    <div class="img-placeholder aspect-[4/3]">
+                        <i class="ri-shirt-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Jaket Varsity #2</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Jaket Varsity</h4>
+                        <span>Bordir Punggung & Dada</span>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="portfolio-item" data-category="seragam" data-title="Seragam Instansi" data-description="Full Set dengan Bordir" data-aos="fade-up" data-aos-delay="200">
+                    <div class="img-placeholder aspect-square">
+                        <i class="ri-team-line text-4xl text-blue/30 mb-2"></i>
+                        <span class="text-navy/40 text-sm font-medium">Seragam Instansi #2</span>
+                    </div>
+                    <div class="portfolio-item-overlay">
+                        <h4>Seragam Instansi</h4>
+                        <span>Full Set dengan Bordir</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="ri-close-line"></i>
+            </button>
+            <div class="modal-image">
+                <div class="img-placeholder" style="min-height: 350px; border-radius: 16px 16px 0 0;">
+                    <i class="ri-image-line text-5xl text-blue/30"></i>
+                    <span>Preview gambar</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <h3 class="modal-title font-poppins font-semibold text-xl text-navy"></h3>
+                <p class="modal-description text-gray-custom mt-2"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== WORK PROCESS ==================== -->
+    <section id="process" class="py-20 lg:py-28 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Work Process</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Proses Kerja <span class="text-blue">Kami</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Alur kerja kami dirancang untuk memberikan pengalaman terbaik dari awal hingga produk di tangan Anda.
+                </p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative">
+                <!-- Connection Line (desktop) -->
+                <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-blue/20 via-blue to-blue/20 -translate-y-1/2"></div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative z-10 mx-auto w-20 h-20 bg-white border-4 border-blue rounded-full flex items-center justify-center shadow-lg shadow-blue/10 mb-6">
+                            <i class="ri-chat-3-line text-3xl text-blue"></i>
+                        </div>
+                        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-8 h-8 bg-blue rounded-full flex items-center justify-center text-white font-poppins font-bold text-sm -mt-2 z-20 shadow-md">1</div>
+                        <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Konsultasi</h3>
+                        <p class="text-gray-custom text-sm leading-relaxed">Diskusikan kebutuhan Anda bersama tim kami untuk mendapatkan solusi terbaik.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="relative z-10 mx-auto w-20 h-20 bg-white border-4 border-blue rounded-full flex items-center justify-center shadow-lg shadow-blue/10 mb-6">
+                            <i class="ri-palette-line text-3xl text-blue"></i>
+                        </div>
+                        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-8 h-8 bg-blue rounded-full flex items-center justify-center text-white font-poppins font-bold text-sm -mt-2 z-20 shadow-md">2</div>
+                        <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Desain</h3>
+                        <p class="text-gray-custom text-sm leading-relaxed">Tim desainer kami akan membuatkan mockup sesuai keinginan Anda.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="relative z-10 mx-auto w-20 h-20 bg-white border-4 border-blue rounded-full flex items-center justify-center shadow-lg shadow-blue/10 mb-6">
+                            <i class="ri-settings-3-line text-3xl text-blue"></i>
+                        </div>
+                        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-8 h-8 bg-blue rounded-full flex items-center justify-center text-white font-poppins font-bold text-sm -mt-2 z-20 shadow-md">3</div>
+                        <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Produksi</h3>
+                        <p class="text-gray-custom text-sm leading-relaxed">Proses produksi dikerjakan dengan standar kualitas tinggi dan pengawasan ketat.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative text-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="relative z-10 mx-auto w-20 h-20 bg-white border-4 border-blue rounded-full flex items-center justify-center shadow-lg shadow-blue/10 mb-6">
+                            <i class="ri-truck-line text-3xl text-blue"></i>
+                        </div>
+                        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-8 h-8 bg-blue rounded-full flex items-center justify-center text-white font-poppins font-bold text-sm -mt-2 z-20 shadow-md">4</div>
+                        <h3 class="font-poppins font-semibold text-lg text-navy mb-2">Pengiriman</h3>
+                        <p class="text-gray-custom text-sm leading-relaxed">Produk selesai akan dikemas rapi dan dikirim tepat waktu ke lokasi Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section id="whyus" class="py-20 lg:py-28 bg-navy relative overflow-hidden">
+        <!-- Decorative -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-72 h-72 bg-blue/5 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/20 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Why Choose Us</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-white mb-4">
+                    Mengapa Memilih <span class="text-blue">Kami?</span>
+                </h2>
+                <p class="text-white/60 leading-relaxed">
+                    Kami berkomitmen memberikan layanan terbaik dengan berbagai keunggulan yang menjadi alasan ratusan client mempercayakan produksinya kepada kami.
+                </p>
+            </div>
+
+            <!-- Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="why-card bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 mx-auto bg-blue/20 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500">
+                        <i class="ri-award-line text-3xl text-blue"></i>
+                    </div>
+                    <h4 class="font-poppins font-semibold text-xl text-white mb-3">Kualitas Premium</h4>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Menggunakan bahan dan teknik terbaik untuk menghasilkan produk yang memenuhi standar kualitas tertinggi.
+                    </p>
+                </div>
+
+                <div class="why-card bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 mx-auto bg-blue/20 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500">
+                        <i class="ri-price-tag-3-line text-3xl text-blue"></i>
+                    </div>
+                    <h4 class="font-poppins font-semibold text-xl text-white mb-3">Harga Kompetitif</h4>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Harga bersaing tanpa mengorbankan kualitas, memberikan nilai terbaik untuk setiap investasi Anda.
+                    </p>
+                </div>
+
+                <div class="why-card bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 mx-auto bg-blue/20 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500">
+                        <i class="ri-time-line text-3xl text-blue"></i>
+                    </div>
+                    <h4 class="font-poppins font-semibold text-xl text-white mb-3">Produksi Tepat Waktu</h4>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Komitmen kami untuk menyelesaikan setiap pesanan sesuai deadline yang telah disepakati bersama.
+                    </p>
+                </div>
+
+                <div class="why-card bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-16 h-16 mx-auto bg-blue/20 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500">
+                        <i class="ri-brush-line text-3xl text-blue"></i>
+                    </div>
+                    <h4 class="font-poppins font-semibold text-xl text-white mb-3">Support Desain</h4>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Tim desainer profesional siap membantu mewujudkan ide kreatif Anda menjadi desain yang memukau.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section id="testimonials" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Testimonials</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Apa Kata <span class="text-blue">Mereka?</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Testimoni dari para client yang telah mempercayakan produksi garmennya kepada kami.
+                </p>
+            </div>
+
+            <!-- Swiper -->
+            <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="100">
+                <div class="swiper-wrapper pb-12">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="bg-light border border-gray-100 rounded-2xl p-8 h-full relative">
+                            <i class="ri-double-quotes-l text-4xl text-blue/10 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                            </div>
+                            <p class="text-gray-custom leading-relaxed mb-6 italic">
+                                "Hasil sablon sangat memuaskan, warna tajam dan tidak mudah luntur. Sudah 3 kali order di sini dan selalu puas dengan hasilnya. Recommended banget!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="testimonial-avatar-placeholder">A</div>
+                                <div>
+                                    <h4 class="font-poppins font-semibold text-navy">Ahmad Fauzi</h4>
+                                    <p class="text-gray-custom text-sm">PT. Maju Bersama</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="bg-light border border-gray-100 rounded-2xl p-8 h-full relative">
+                            <i class="ri-double-quotes-l text-4xl text-blue/10 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                            </div>
+                            <p class="text-gray-custom leading-relaxed mb-6 italic">
+                                "Bordir logonya rapi banget, detail dan presisi. Untuk seragam kantor kami, hasilnya sangat profesional. Pengiriman juga tepat waktu!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="testimonial-avatar-placeholder">S</div>
+                                <div>
+                                    <h4 class="font-poppins font-semibold text-navy">Sari Dewi</h4>
+                                    <p class="text-gray-custom text-sm">CV. Karya Mandiri</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="bg-light border border-gray-100 rounded-2xl p-8 h-full relative">
+                            <i class="ri-double-quotes-l text-4xl text-blue/10 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-half-fill text-amber-400"></i>
+                            </div>
+                            <p class="text-gray-custom leading-relaxed mb-6 italic">
+                                "Saya pesan jaket bomber untuk komunitas, hasilnya keren banget! Bahan tebal dan nyaman, bordirnya juga sangat detail. Pasti order lagi!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="testimonial-avatar-placeholder">R</div>
+                                <div>
+                                    <h4 class="font-poppins font-semibold text-navy">Rizky Pratama</h4>
+                                    <p class="text-gray-custom text-sm">Komunitas Motor XYZ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide">
+                        <div class="bg-light border border-gray-100 rounded-2xl p-8 h-full relative">
+                            <i class="ri-double-quotes-l text-4xl text-blue/10 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                            </div>
+                            <p class="text-gray-custom leading-relaxed mb-6 italic">
+                                "Untuk brand clothing kami, kualitas sablon DTF di sini luar biasa. Full color dan detail-nya sangat tajam. Harga juga sangat kompetitif!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="testimonial-avatar-placeholder">D</div>
+                                <div>
+                                    <h4 class="font-poppins font-semibold text-navy">Diana Putri</h4>
+                                    <p class="text-gray-custom text-sm">Brand Streetwear Local</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide">
+                        <div class="bg-light border border-gray-100 rounded-2xl p-8 h-full relative">
+                            <i class="ri-double-quotes-l text-4xl text-blue/10 absolute top-6 right-6"></i>
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                                <i class="ri-star-fill text-amber-400"></i>
+                            </div>
+                            <p class="text-gray-custom leading-relaxed mb-6 italic">
+                                "Sudah langganan bikin polo shirt kantor di sini. Selalu konsisten kualitasnya, pelayanan ramah, dan responsif. Sangat direkomendasikan!"
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="testimonial-avatar-placeholder">B</div>
+                                <div>
+                                    <h4 class="font-poppins font-semibold text-navy">Budi Santoso</h4>
+                                    <p class="text-gray-custom text-sm">PT. Sentosa Abadi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CLIENTS ==================== -->
+    <section id="clients" class="py-20 lg:py-28 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Our Clients</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Dipercaya Oleh <span class="text-blue">Banyak Client</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Perusahaan dan brand yang telah mempercayakan kebutuhan garmen mereka kepada kami.
+                </p>
+            </div>
+
+            <!-- Client Logos Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 1</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 2</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 3</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 4</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 5</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 6</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 7</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 8</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 9</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 10</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 11</span>
+                </div>
+                <div class="client-logo bg-white rounded-xl p-6 flex items-center justify-center border border-gray-100 h-24">
+                    <span class="font-poppins font-bold text-navy/30 text-lg">Client 12</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 bg-blue/10 rounded-full px-4 py-1.5 mb-6">
+                    <div class="w-1.5 h-1.5 bg-blue rounded-full"></div>
+                    <span class="text-blue text-sm font-semibold uppercase tracking-wider">Contact Us</span>
+                </div>
+                <h2 class="font-poppins font-bold text-3xl sm:text-4xl text-navy mb-4">
+                    Hubungi <span class="text-blue">Kami</span>
+                </h2>
+                <p class="text-gray-custom leading-relaxed">
+                    Konsultasikan kebutuhan garmen Anda dengan tim kami. Kami siap membantu mewujudkan project Anda.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Left - Contact Info -->
+                <div data-aos="fade-right">
+                    <div class="space-y-6">
+                        <!-- Address -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <i class="ri-map-pin-2-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-poppins font-semibold text-navy mb-1">Alamat</h4>
+                                <p class="text-gray-custom text-sm leading-relaxed">Jl. Garuda No. 123, Kelurahan Sukamaju,<br>Kecamatan Cimanggis, Kota Depok, Jawa Barat 16451</p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/6281234567890" target="_blank" class="contact-info-card block">
+                            <div class="contact-info-icon">
+                                <i class="ri-whatsapp-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-poppins font-semibold text-navy mb-1">WhatsApp</h4>
+                                <p class="text-gray-custom text-sm">0812-3456-7890</p>
+                            </div>
+                        </a>
+
+                        <!-- Email -->
+                        <a href="mailto:info@garmentku.com" class="contact-info-card block">
+                            <div class="contact-info-icon">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-poppins font-semibold text-navy mb-1">Email</h4>
+                                <p class="text-gray-custom text-sm">info@garmentku.com</p>
+                            </div>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/garmentku" target="_blank" class="contact-info-card block">
+                            <div class="contact-info-icon">
+                                <i class="ri-instagram-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-poppins font-semibold text-navy mb-1">Instagram</h4>
+                                <p class="text-gray-custom text-sm">@garmentku</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right - Google Maps -->
+                <div data-aos="fade-left">
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.2!2d106.85!3d-6.37!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMjInMTIuMCJTIDEwNsKwNTEnMDAuMCJF!5e0!3m2!1sid!2sid!4v1234567890"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokasi GarmentKu"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-navy pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                <!-- Column 1 - About -->
+                <div class="lg:col-span-2">
+                    <a href="#home" class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 bg-blue rounded-lg flex items-center justify-center">
+                            <i class="ri-shirt-line text-white text-xl"></i>
+                        </div>
+                        <span class="font-poppins font-bold text-xl text-white">
+                            Garment<span class="text-blue">Ku</span>
+                        </span>
+                    </a>
+                    <p class="text-white/50 text-sm leading-relaxed max-w-md mb-6">
+                        GarmentKu adalah UMKM yang bergerak di bidang sablon, bordir, dan produksi clothing apparel. Kami berkomitmen memberikan layanan terbaik dengan harga kompetitif untuk memenuhi kebutuhan garmen Anda.
+                    </p>
+                    <!-- Social Media -->
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="footer-social-icon" aria-label="Instagram">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="Facebook">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="footer-social-icon" aria-label="TikTok">
+                            <i class="ri-tiktok-line"></i>
+                        </a>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="footer-social-icon" aria-label="WhatsApp">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2 - Quick Links -->
+                <div>
+                    <h3 class="font-poppins font-semibold text-white mb-5">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Home</a></li>
+                        <li><a href="#about" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>About Us</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Services</a></li>
+                        <li><a href="#portfolio" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Portfolio</a></li>
+                        <li><a href="#process" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Process</a></li>
+                        <li><a href="#testimonials" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Testimonials</a></li>
+                        <li><a href="#contact" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 - Services -->
+                <div>
+                    <h3 class="font-poppins font-semibold text-white mb-5">Layanan</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Sablon Manual</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Sablon DTF</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Bordir Komputer</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Kaos Custom</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Polo Shirt</a></li>
+                        <li><a href="#services" class="footer-link text-sm flex items-center gap-2"><i class="ri-arrow-right-s-line text-blue/50"></i>Seragam</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <p class="text-white/40 text-sm">
+                        &copy; <span id="currentYear">2024</span> GarmentKu. All rights reserved.
+                    </p>
+                    <p class="text-white/30 text-xs">
+                        Sablon • Bordir • Clothing Apparel
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
